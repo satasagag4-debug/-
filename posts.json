@@ -1,5 +1,5 @@
 {
-  "total": 236,
+  "total": 240,
   "posts": [
     {
       "id": 1,
@@ -2914,9 +2914,29 @@
       "delete_after_40h": false,
       "tree_reply_required": true,
       "note": "朝バッチ報告・すごいリスト11.9万表示の洗濯機修理違和感クイズ"
+    },
+    {
+      "id": 249,
+      "status": "posted",
+      "category": "news",
+      "is_news": true,
+      "is_trend_news": true,
+      "is_celebrity": true,
+      "delete_after_40h": true,
+      "tree_reply_required": true,
+      "title": "シルクロード＆ゆん、200人が祝福の豪華披露宴　純白2ショット＆特大ケーキ",
+      "text": "シルクロード＆ゆんの結婚披露宴がテーマパークすぎた😳\n白タキシード＆ウェディングドレスで登場して、YouTuberら約200人が集結。特大ケーキまで登場して、1年以上かけて準備してたんだって🎉\n2023年に結婚して、今は2児のパパママなのがまたいい🥹\n\n#シルクロード #ゆん #フィッシャーズ\n\nhttps://linkmisty.com/c/551ptkx2/",
+      "media_type": "text",
+      "media": [],
+      "media_files": null,
+      "linkmisty_url": "https://linkmisty.com/c/551ptkx2/",
+      "linkmisty_card_id": "11827",
+      "source_url": "https://www.oricon.co.jp/news/2496041/full/",
+      "added_at": "2026-11-29T19:05:08+09:00",
+      "post_count": 0
     }
   ],
-  "updated_at": "2026-11-29T16:00:00+09:00",
-  "total_posts": 236,
-  "max_id": 245
+  "updated_at": "2026-11-29T19:08:32+09:00",
+  "total_posts": 240,
+  "max_id": 249
 }
