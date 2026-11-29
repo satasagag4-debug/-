@@ -2869,9 +2869,54 @@
       "tree_reply_required": true,
       "added_at": "2026-11-28T19:06:53+09:00",
       "post_count": 0
+    },
+    {
+      "id": 246,
+      "text": "この男性が路上で何のためにこれ描いてるのか、最後まで見ても結局わからなかったんだが…\n\n誰かこれ何描いてるのか教えて😭😭",
+      "media": [
+        "media/preset246_video.mp4"
+      ],
+      "source_url": "https://x.com/warunghorror/status/2126575758932074515",
+      "category": "mystery",
+      "status": "queued",
+      "added_at": "2026-11-29T16:00:00+09:00",
+      "is_celebrity": false,
+      "delete_after_40h": false,
+      "tree_reply_required": true,
+      "note": "ユーザー依頼で47.4秒動画を約半分(23.0秒)にカットし、何を描いているか分からない状態にした"
+    },
+    {
+      "id": 247,
+      "text": "やらかした瞬間に男子がめちゃくちゃ盛り上がってるの最高すぎるだろｗｗ\n\nこれぞ青春すぎて何回でも見ちゃうんだが…",
+      "media": [
+        "media/preset247_video.mp4"
+      ],
+      "source_url": "https://x.com/murinomiyu_jp/status/2126547938214346941",
+      "category": "humor",
+      "status": "queued",
+      "added_at": "2026-11-29T16:00:00+09:00",
+      "is_celebrity": false,
+      "delete_after_40h": false,
+      "tree_reply_required": true,
+      "note": "朝バッチ報告・エンタメリスト301万表示の青春20秒動画"
+    },
+    {
+      "id": 248,
+      "text": "妻から「洗濯機を修理中だよ！」って写真が届いたんだけど\n\n夫がそれを見た瞬間に激怒して怒鳴りながら帰ってきたらしい…\n\nこれなんで怒ったのか理由わかる人いる？？",
+      "media": [
+        "media/preset248_img1.jpg"
+      ],
+      "source_url": "https://x.com/nobi_xx/status/2126498680920486391",
+      "category": "quiz",
+      "status": "queued",
+      "added_at": "2026-11-29T16:00:00+09:00",
+      "is_celebrity": false,
+      "delete_after_40h": false,
+      "tree_reply_required": true,
+      "note": "朝バッチ報告・すごいリスト11.9万表示の洗濯機修理違和感クイズ"
     }
   ],
-  "updated_at": "2026-11-28T19:06:53.680050+09:00",
+  "updated_at": "2026-11-29T16:00:00+09:00",
   "total_posts": 236,
   "max_id": 245
 }
