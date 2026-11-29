@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T19:08:59+09:00",
+  "updated_at": "2026-11-30T03:23:29+09:00",
   "total_posts": 240,
   "max_id": 249,
   "rules_version": "2026-11-28-r61",
@@ -31,7 +31,9 @@
     61
   ],
   "latest_updated_ids": [
-    84
+    240,
+    245,
+    249
   ],
   "latest_added_ids": [
     249
