@@ -2917,7 +2917,7 @@
     },
     {
       "id": 249,
-      "status": "posted",
+      "status": "queued",
       "category": "news",
       "is_news": true,
       "is_trend_news": true,
@@ -2925,7 +2925,7 @@
       "delete_after_40h": true,
       "tree_reply_required": true,
       "title": "シルクロード＆ゆん、200人が祝福の豪華披露宴　純白2ショット＆特大ケーキ",
-      "text": "シルクロード＆ゆんの結婚披露宴がテーマパークすぎた😳\n白タキシード＆ウェディングドレスで登場して、YouTuberら約200人が集結。特大ケーキまで登場して、1年以上かけて準備してたんだって🎉\n2023年に結婚して、今は2児のパパママなのがまたいい🥹\n\n#シルクロード #ゆん #フィッシャーズ\n\nhttps://linkmisty.com/c/551ptkx2/",
+      "text": "シルクロード＆ゆんの結婚披露宴がテーマパークすぎた😳\n白タキシード＆ドレスで登場して、YouTuberら約200人が集結。特大ケーキまで出て、1年以上かけて準備してたんだって🎉\n2023年に結婚して、今は2児のパパママなのもいい🥹\n\n#シルクロード #ゆん #フィッシャーズ\n\nhttps://linkmisty.com/c/551ptkx2/",
       "media_type": "text",
       "media": [],
       "media_files": null,
@@ -2936,7 +2936,7 @@
       "post_count": 0
     }
   ],
-  "updated_at": "2026-11-29T19:08:32+09:00",
+  "updated_at": "2026-11-29T19:08:59+09:00",
   "total_posts": 240,
   "max_id": 249
 }
