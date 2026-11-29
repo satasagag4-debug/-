@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T03:23:29+09:00",
-  "total_posts": 240,
-  "max_id": 249,
+  "updated_at": "2026-11-30T06:00:49+09:00",
+  "total_posts": 241,
+  "max_id": 250,
   "rules_version": "2026-11-28-r61",
   "files": {
     "posts": "posts.json",
@@ -36,6 +36,6 @@
     249
   ],
   "latest_added_ids": [
-    249
+    250
   ]
 }
