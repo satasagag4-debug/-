@@ -3046,9 +3046,26 @@
       "post_count": 0,
       "linkmisty_url": "https://linkmisty.com/c/gd46r8b/",
       "linkmisty_card_id": "11914"
+    },
+    {
+      "id": 257,
+      "text": "友達からプレゼントもらったんだけど、これ渡してくるってどういうつもりなんだろ……\n\n普通に傷ついて聞いたら最後逆ギレされて意味わからん😭",
+      "media": [
+        "media/preset257_img1.jpg",
+        "media/preset257_img2.jpg",
+        "media/preset257_img3.jpg"
+      ],
+      "tree_reply": null,
+      "status": "queued",
+      "category": "story_line",
+      "source_url": "https://x.com/xvv_ia/status/2127250013197844750",
+      "added_at": "2026-11-30T22:31:02+09:00",
+      "post_count": 0,
+      "posted_at": null,
+      "posted_urls": []
     }
   ],
-  "updated_at": "2026-11-30T21:21:25+09:00",
-  "total_posts": 247,
-  "max_id": 256
+  "updated_at": "2026-11-30T22:31:02+09:00",
+  "total_posts": 248,
+  "max_id": 257
 }
