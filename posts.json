@@ -3063,6 +3063,21 @@
       "post_count": 0,
       "posted_at": null,
       "posted_urls": []
+    },
+    {
+      "id": 258,
+      "title": "大宮駅改札でわざわざ戻ってくる男（不正乗車）",
+      "text": "このオッサン、改札通ったのにわざわざ戻ってきたからなんか怪しいと思ってコメントみたら理由察して戦慄した\n\nどんだけ闇深いんだよ...",
+      "media_type": "video",
+      "media": [
+        "media/preset258_video.mp4"
+      ],
+      "media_md5": "4489438d46049c3dc8c41bdf664734b5",
+      "category": "train_trouble",
+      "is_train": true,
+      "status": "queued",
+      "added_at": "2026-12-01T08:19:30+09:00",
+      "tree_reply": null
     }
   ],
   "updated_at": "2026-11-30T22:31:02+09:00",
