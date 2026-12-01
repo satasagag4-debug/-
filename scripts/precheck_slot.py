@@ -202,7 +202,7 @@ def main():
             if st not in ("queued", "posted"):
                 continue
             pid = p["id"]
-            if pid in exclude_ids or pid in entame_cd_ids:
+            if pid in exclude_ids or pid in entame_cd_ids or pid in (242, 260):
                 continue
             if p.get("high_performing") or p.get("must_repost_within_24h"):
                 continue
