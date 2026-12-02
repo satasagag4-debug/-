@@ -1,5 +1,5 @@
 {
-  "total": 255,
+  "total": 258,
   "posts": [
     {
       "id": 1,
@@ -3218,9 +3218,30 @@
       "source_url": "https://x.com/R_son0130/status/2127673378765185215",
       "added_at": "2026-12-02T18:15:13.550398+09:00",
       "post_count": 0
+    },
+    {
+      "id": 267,
+      "status": "queued",
+      "category": "celebrity_trend",
+      "is_news": true,
+      "is_trend_news": true,
+      "is_celebrity": true,
+      "delete_after_40h": true,
+      "tree_reply_required": true,
+      "title": "相川七瀬×＝LOVE『FNS歌謡祭』で「夢見る少女じゃいられない」コラボ披露、一夜限りの特別ステージに反響",
+      "text": "『2026 FNS歌謡祭』で相川七瀬×＝LOVEが「夢見る少女じゃいられない」を一夜限りのコラボ披露🔥\n\nこの日のための特別振付＆豪華ステージにSNSで反響続々…！22時台にはイコラブ単独歌唱も✨\n\nhttps://linkmisty.com/c/ugedlqj/",
+      "media_type": "text",
+      "media": [],
+      "media_files": [],
+      "linkmisty_url": "https://linkmisty.com/c/ugedlqj/",
+      "linkmisty_card_id": "12088",
+      "source_url": "https://x.com/fns_kayousai/status/2128066896419557782",
+      "added_at": "2026-12-02T19:08:17+09:00",
+      "post_count": 0,
+      "tree_reply": "この日のために用意された特別振付、相川七瀬さんとの並びが豪華すぎましたね…！\n\nコラボ写真・詳細はこちら\nhttps://linkmisty.com/c/ugedlqj/"
     }
   ],
-  "updated_at": "2026-12-01T19:07:00+09:00",
-  "total_posts": 255,
-  "max_id": 264
+  "updated_at": "2026-12-02T19:08:17+09:00",
+  "total_posts": 258,
+  "max_id": 267
 }
