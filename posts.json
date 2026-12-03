@@ -1,5 +1,5 @@
 {
-  "total": 258,
+  "total": 263,
   "posts": [
     {
       "id": 1,
@@ -3281,9 +3281,36 @@
       "tree_reply": "これだけ集まってるの、ただの事故じゃなかった\n\n理由はこちら\nhttps://linkmisty.com/c/lqgkqmr/",
       "category": "shock_visual",
       "added_at": "2026-12-03T09:24:12+09:00"
+    },
+    {
+      "id": 271,
+      "status": "queued",
+      "text": "え、、、これやばくない？？\n\n舞台挨拶中なのに、お腹の下の方にあるこのしこりは何？って思ったけど、、\n\n下をモゾモゾずっと気にしてる理由知ったら驚愕したわ、、、\n\n芸能界闇深すぎる、、、",
+      "media": [
+        "media/preset271_video.mp4",
+        "media/preset271_img2.jpg",
+        "media/preset271_img3.jpg"
+      ],
+      "media_type": "video_and_image",
+      "category": "shock_visual",
+      "added_at": "2026-12-03T17:41:50+09:00",
+      "tree_reply": "続きの動画で中まで見せてるシーンあってえどかった\n\nこういうことだったんや、、闇深すぎるだろ、、、\n\nhttps://momentary.link/G6Bwus",
+      "tree_reply_required": true
+    },
+    {
+      "id": 272,
+      "status": "queued",
+      "text": "嘘だよね？？？  \n\nお金あっていくらでも脱毛できるのになんでこんなに毛が生えてるの？？？？  \n\nコメ欄から理由知って引きました。 \n\n芸能界って闇深い…。",
+      "media": [
+        "media/preset272_img1.jpg",
+        "media/preset272_img2.jpg"
+      ],
+      "media_type": "image",
+      "category": "shock_visual",
+      "added_at": "2026-12-03T17:43:30+09:00"
     }
   ],
-  "updated_at": "2026-12-03T09:29:30+09:00",
-  "total_posts": 258,
-  "max_id": 267
+  "updated_at": "2026-12-03T17:45:43+09:00",
+  "total_posts": 263,
+  "max_id": 272
 }
