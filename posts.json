@@ -1,5 +1,5 @@
 {
-  "total": 269,
+  "total": 270,
   "posts": [
     {
       "id": 1,
@@ -3402,9 +3402,29 @@
       "added_at": "2026-12-03T19:05:37+09:00",
       "post_count": 0,
       "tree_reply": "寂しいけど、次の人生も応援したくなりますね…\n\n本人のコメント全文はこちら\nhttps://linkmisty.com/c/wvnh4j855725/"
+    },
+    {
+      "id": 283,
+      "status": "queued",
+      "category": "question",
+      "text": "この動画見て友達が大号泣してたんだけどマジでどういうこと？\n\nわかる人いますか？？？？",
+      "media_type": "video",
+      "media": [
+        "media/preset283_video.mp4"
+      ],
+      "media_files": [
+        "media/preset283_video.mp4"
+      ],
+      "linkmisty_url": "https://linkmisty.com/c/3y417763/",
+      "linkmisty_card_id": "12230",
+      "tree_reply_required": true,
+      "source_url": "https://x.com/NLagws/status/2128294536698839299",
+      "source_author": "@NLagws",
+      "added_at": "2026-12-04T07:17:32+09:00",
+      "post_count": 0
     }
   ],
-  "updated_at": "2026-12-03T19:05:46+09:00",
-  "total_posts": 269,
-  "max_id": 282
+  "updated_at": "2026-12-04T07:21:38+09:00",
+  "total_posts": 270,
+  "max_id": 283
 }
