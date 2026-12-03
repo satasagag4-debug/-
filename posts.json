@@ -1,5 +1,5 @@
 {
-  "total": 272,
+  "total": 268,
   "posts": [
     {
       "id": 1,
@@ -3312,62 +3312,6 @@
       "tree_reply_required": true
     },
     {
-      "id": 273,
-      "status": "queued",
-      "category": "entertainment",
-      "text": "【反響】\n安住紳一郎アナウンサー\n\nJR馬喰町駅の事件を巡るホームドアの議論について、自身の見解を語る。\n\n怖いと思うけどよく言えたな...",
-      "media": [
-        "media/preset273_img1.jpg"
-      ],
-      "media_type": "image",
-      "tree_reply": null,
-      "source_url": "https://x.com/R_son0130/status/2128124268638863382",
-      "added_at": "2026-12-03T18:18:00+09:00",
-      "post_count": 0
-    },
-    {
-      "id": 274,
-      "status": "queued",
-      "category": "entertainment",
-      "text": "tuki.（17）のライブ集合写真が1550万表示の大反響。\n\n客層がコンカフェのイベントみたいで、想像してたライブの雰囲気と全然違ったwww\n\ntukiの顔気になるな...",
-      "media": [
-        "media/preset274_img1.jpg"
-      ],
-      "media_type": "image",
-      "tree_reply": null,
-      "source_url": "https://x.com/R_son0130/status/2128101752457318595",
-      "added_at": "2026-12-03T18:18:00+09:00",
-      "post_count": 0
-    },
-    {
-      "id": 275,
-      "status": "queued",
-      "category": "entertainment",
-      "text": "櫻井翔の履歴書、改めて見ると経歴が強すぎる。\n\n小学校から慶應に通い、高校在学中に嵐としてデビュー。\nアイドル活動をしながら慶應大学を卒業し、24歳でニュースキャスターに。\n\n学歴も職歴もあまりにも華麗すぎる。",
-      "media": [
-        "media/preset275_img1.jpg"
-      ],
-      "media_type": "image",
-      "tree_reply": null,
-      "source_url": "https://x.com/R_son0130/status/2128094106589266315",
-      "added_at": "2026-12-03T18:18:00+09:00",
-      "post_count": 0
-    },
-    {
-      "id": 276,
-      "status": "queued",
-      "category": "entertainment",
-      "text": "森香澄、なえなの、長浜広奈が全員同じ事務所って、seju強すぎる。\n\n所属タレント28人を、話題性とメディアでの存在感でTier分けしてみた。\n\n並べてみると、テレビでもSNSでも見かける顔が多くてびっくりした。",
-      "media": [
-        "media/preset276_img1.jpg"
-      ],
-      "media_type": "image",
-      "tree_reply": null,
-      "source_url": "https://x.com/R_son0130/status/2128139341121945756",
-      "added_at": "2026-12-03T18:18:00+09:00",
-      "post_count": 0
-    },
-    {
       "id": 277,
       "status": "queued",
       "category": "quiz",
@@ -3438,7 +3382,7 @@
       "post_count": 0
     }
   ],
-  "updated_at": "2026-12-03T18:20:13+09:00",
+  "updated_at": "2026-12-03T18:23:01+09:00",
   "total_posts": 272,
   "max_id": 281
 }
