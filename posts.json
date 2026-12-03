@@ -1,5 +1,5 @@
 {
-  "total": 268,
+  "total": 269,
   "posts": [
     {
       "id": 1,
@@ -3380,9 +3380,30 @@
       "source_url": "https://x.com/aller_seelen321/status/2128321449958207897",
       "added_at": "2026-12-03T18:18:00+09:00",
       "post_count": 0
+    },
+    {
+      "id": 282,
+      "status": "queued",
+      "category": "news",
+      "is_news": true,
+      "is_trend_news": true,
+      "is_celebrity": true,
+      "delete_after_40h": true,
+      "tree_reply_required": true,
+      "title": "沢口愛華、来年3月末で芸能界引退へ『念願の会社勤めをしてみようかと』",
+      "text": "沢口愛華が2027年3月末で芸能界を引退すると発表😳\n\n事務所を退所して「念願の会社勤め」に挑戦する意向で、ネット上でも衝撃が広がっています…！\n\nhttps://linkmisty.com/c/wvnh4j855725/",
+      "media_type": "text",
+      "media": [],
+      "media_files": [],
+      "linkmisty_url": "https://linkmisty.com/c/wvnh4j855725/",
+      "linkmisty_card_id": "12185",
+      "source_url": "https://www.oricon.co.jp/news/2497001/full/",
+      "added_at": "2026-12-03T19:05:37+09:00",
+      "post_count": 0,
+      "tree_reply": "寂しいけど、次の人生も応援したくなりますね…\n\n本人のコメント全文はこちら\nhttps://linkmisty.com/c/wvnh4j855725/"
     }
   ],
-  "updated_at": "2026-12-03T18:55:46+09:00",
-  "total_posts": 272,
-  "max_id": 281
+  "updated_at": "2026-12-03T19:05:46+09:00",
+  "total_posts": 269,
+  "max_id": 282
 }
