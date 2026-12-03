@@ -3244,9 +3244,46 @@
       "added_at": "2026-12-02T19:08:17+09:00",
       "post_count": 0,
       "tree_reply": "この日のために用意された特別振付、相川七瀬さんとの並びが豪華すぎましたね…！\n\nコラボ写真・詳細はこちら\nhttps://linkmisty.com/c/ugedlqj/"
+    },
+    {
+      "id": 268,
+      "status": "queued",
+      "text": "嘘だろ…今、新宿駅がとんでもないことになってるんだけど何があったの、、、\n\n全列車が緊急停止してて全然動く気配がないんだけど、コメント見て事情知って震えが止まらなくなった、、、",
+      "media": [
+        "media/preset268_video.mp4"
+      ],
+      "media_type": "video",
+      "tree_reply": "新宿で何が起きてるのか分からず見てたけど、理由が分かった瞬間ゾッとした\nhttps://linkmisty.com/c/r2arl925422/",
+      "category": "shock_visual",
+      "added_at": "2026-12-03T08:50:41+09:00",
+      "is_train": true
+    },
+    {
+      "id": 269,
+      "status": "queued",
+      "text": "ゲーム配信者さん、間違えて絶対に見せちゃいけない棚を開けてしまい世界に配信されるｗｗｗ\n\n焦ってる理由知った瞬間、闇深すぎて声出た、、、",
+      "media": [
+        "media/preset269_video.mp4"
+      ],
+      "media_type": "video",
+      "tree_reply": "配信者がこんなに焦る理由、闇深すぎるｗｗ\n\n答えはここ\nhttps://linkmisty.com/c/dm5yonyec/",
+      "category": "shock_visual",
+      "added_at": "2026-12-03T08:54:21+09:00"
+    },
+    {
+      "id": 270,
+      "status": "queued",
+      "text": "大変な事になってる。\nこれ何があったのか誰か教えて、、、",
+      "media": [
+        "media/preset270_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": "これだけ集まってるの、ただの事故じゃなかった\n\n理由はこちら\nhttps://linkmisty.com/c/lqgkqmr/",
+      "category": "shock_visual",
+      "added_at": "2026-12-03T09:24:12+09:00"
     }
   ],
-  "updated_at": "2026-12-03T03:46:28+09:00",
+  "updated_at": "2026-12-03T09:29:30+09:00",
   "total_posts": 258,
   "max_id": 267
 }
