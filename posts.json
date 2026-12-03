@@ -1,5 +1,5 @@
 {
-  "total": 263,
+  "total": 272,
   "posts": [
     {
       "id": 1,
@@ -3310,9 +3310,135 @@
       "added_at": "2026-12-03T17:43:30+09:00",
       "tree_reply": "そういう事情があったんだ、、、\n\nこれは闇深すぎるだろ…\nhttps://linkmisty.com/c/els19150778/",
       "tree_reply_required": true
+    },
+    {
+      "id": 273,
+      "status": "queued",
+      "category": "entertainment",
+      "text": "【反響】\n安住紳一郎アナウンサー\n\nJR馬喰町駅の事件を巡るホームドアの議論について、自身の見解を語る。\n\n怖いと思うけどよく言えたな...",
+      "media": [
+        "media/preset273_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/R_son0130/status/2128124268638863382",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 274,
+      "status": "queued",
+      "category": "entertainment",
+      "text": "tuki.（17）のライブ集合写真が1550万表示の大反響。\n\n客層がコンカフェのイベントみたいで、想像してたライブの雰囲気と全然違ったwww\n\ntukiの顔気になるな...",
+      "media": [
+        "media/preset274_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/R_son0130/status/2128101752457318595",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 275,
+      "status": "queued",
+      "category": "entertainment",
+      "text": "櫻井翔の履歴書、改めて見ると経歴が強すぎる。\n\n小学校から慶應に通い、高校在学中に嵐としてデビュー。\nアイドル活動をしながら慶應大学を卒業し、24歳でニュースキャスターに。\n\n学歴も職歴もあまりにも華麗すぎる。",
+      "media": [
+        "media/preset275_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/R_son0130/status/2128094106589266315",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 276,
+      "status": "queued",
+      "category": "entertainment",
+      "text": "森香澄、なえなの、長浜広奈が全員同じ事務所って、seju強すぎる。\n\n所属タレント28人を、話題性とメディアでの存在感でTier分けしてみた。\n\n並べてみると、テレビでもSNSでも見かける顔が多くてびっくりした。",
+      "media": [
+        "media/preset276_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/R_son0130/status/2128139341121945756",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 277,
+      "status": "queued",
+      "category": "quiz",
+      "text": "コレ何が正解なんだよまぢで…\n\n何回見ても分からんしイライラする…\n\nだれかわかる人いますか？？",
+      "media": [
+        "media/preset277_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/aller_seelen321/status/2127891391921692993",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 278,
+      "status": "queued",
+      "category": "quiz",
+      "text": "孫を預けた日に、義母から届いた写真がやばい！！\n\n「この子はいい子にしてるよ！」\n\n妻はすぐに迎えに行ったみたい。。\n\nなんでか理由わかる人いる？？\nめっちゃこわいって。。",
+      "media": [
+        "media/preset278_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/aller_seelen321/status/2128321268181291299",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 279,
+      "status": "queued",
+      "category": "quiz",
+      "text": "この問題が昨日からずっとわからない\n\n何が正解なんだよ、、、\n\n答え40でも45でもないらしいです、、、",
+      "media": [
+        "media/preset279_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/aller_seelen321/status/2127891338935062745",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 280,
+      "status": "queued",
+      "category": "quiz",
+      "text": "小学1年生の宿題です。\n\n1つだけ分からないんですが\nわかる人いますか？？",
+      "media": [
+        "media/preset280_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/aller_seelen321/status/2127891530245681568",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
+    },
+    {
+      "id": 281,
+      "status": "queued",
+      "category": "quiz",
+      "text": "同窓会に行った妻から送られてきた写真がこちら、、、\n\nこの写真を見た夫は、離婚を決意した。\nなぜだかわかる？？\n\n観察力すごすぎる。。",
+      "media": [
+        "media/preset281_img1.jpg"
+      ],
+      "media_type": "image",
+      "tree_reply": null,
+      "source_url": "https://x.com/aller_seelen321/status/2128321449958207897",
+      "added_at": "2026-12-03T18:18:00+09:00",
+      "post_count": 0
     }
   ],
-  "updated_at": "2026-12-03T17:45:43+09:00",
-  "total_posts": 263,
-  "max_id": 272
+  "updated_at": "2026-12-03T18:20:13+09:00",
+  "total_posts": 272,
+  "max_id": 281
 }
