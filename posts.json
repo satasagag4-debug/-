@@ -1,5 +1,5 @@
 {
-  "total": 270,
+  "total": 271,
   "posts": [
     {
       "id": 1,
@@ -3427,9 +3427,31 @@
         "a949daaf821a6f949694b4aa9a9e4764"
       ],
       "note": "2026-12-04 ユーザー提供URL（@NLagws、16,490いいね）より登録。最初の5秒＋末尾をカットし全体6分20秒（380秒）に調整。"
+    },
+    {
+      "id": 284,
+      "status": "queued",
+      "category": "news",
+      "is_news": true,
+      "is_trend_news": true,
+      "is_celebrity": true,
+      "delete_after_40h": true,
+      "title": "ちいかわ、第77回NHK紅白歌合戦への特別企画出場が決定！ハチワレ・うさぎらと名曲披露へ",
+      "text": "【衝撃】ちいかわ、NHK紅白歌合戦に初出場決定！！\nハチワレ・うさぎ達もNHKホールに大集合して映画の名曲を披露する模様…\nフジFNS歌謡祭に続くまさかの大晦日参戦にSNS騒然！\n\n詳細はこちら👇\nhttps://linkmisty.com/c/bfa16313157/",
+      "media_type": "text",
+      "media": [],
+      "media_files": [],
+      "linkmisty_url": "https://linkmisty.com/c/bfa16313157/",
+      "linkmisty_card_id": "12263",
+      "tree_reply_required": true,
+      "tree_reply": "大晦日にちいかわがNHKホールに…？\n\n発表の詳細はこちら\nhttps://linkmisty.com/c/bfa16313157/",
+      "source_url": "https://www.nhk.or.jp/kouhaku/topics77/topics_261204-1.html",
+      "added_at": "2026-12-04T19:06:28+09:00",
+      "post_count": 0,
+      "note": "2026-12-04 19:00 トレンドニュース枠。NHKが第77回紅白の特別企画として「ちいかわ」スペシャルステージを発表（NHK紅白公式 12-04）。画像はNHK公式キービジュアル。Linkmistyニュースカード bfa16313157。"
     }
   ],
-  "updated_at": "2026-12-04T07:55:39+09:00",
-  "total_posts": 270,
-  "max_id": 283
+  "updated_at": "2026-12-04T19:06:28+09:00",
+  "total_posts": 271,
+  "max_id": 284
 }
