@@ -1,5 +1,5 @@
 {
-  "total": 271,
+  "total": 272,
   "posts": [
     {
       "id": 1,
@@ -3449,9 +3449,31 @@
       "added_at": "2026-12-04T19:06:28+09:00",
       "post_count": 0,
       "note": "2026-12-04 19:00 トレンドニュース枠。NHKが第77回紅白の特別企画として「ちいかわ」スペシャルステージを発表（NHK紅白公式 12-04）。画像はNHK公式キービジュアル。Linkmistyニュースカード bfa16313157。"
+    },
+    {
+      "id": 285,
+      "status": "queued",
+      "category": "news",
+      "is_news": true,
+      "is_trend_news": true,
+      "is_celebrity": true,
+      "delete_after_40h": true,
+      "tree_reply_required": true,
+      "title": "松本人志、きょう5日『DOWNTOWN+』生配信で復帰へ 『いよいよ！』と反響",
+      "text": "松本人志、きょう5日『DOWNTOWN+』生配信で復帰へ\n\n公式Xの“張り紙ショット”にも反響相次ぐ\nhttps://linkmisty.com/c/540pet828425/",
+      "media_type": "text",
+      "media": [],
+      "media_files": [],
+      "linkmisty_url": "https://linkmisty.com/c/540pet828425/",
+      "linkmisty_card_id": "12349",
+      "tree_reply": "きょう19時、いよいよ復帰です\n\n配信の詳細はこちら\nhttps://linkmisty.com/c/540pet828425/",
+      "source_url": "https://www.oricon.co.jp/news/2497658/full/",
+      "added_at": "2026-12-05T19:09:55+09:00",
+      "post_count": 0,
+      "note": "2026-12-05 19:00 トレンドニュース枠。松本人志(63)が12/5 19:00の『DOWNTOWN+』生配信で復帰。同日公式Xが「松本人志様」張り紙ショットを公開（オリコン 12-05）。Linkmistyニュースカード 540pet828425。"
     }
   ],
-  "updated_at": "2026-12-04T19:06:28+09:00",
-  "total_posts": 271,
-  "max_id": 284
+  "updated_at": "2026-12-05T19:09:55+09:00",
+  "total_posts": 272,
+  "max_id": 285
 }
