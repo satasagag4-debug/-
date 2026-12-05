@@ -872,7 +872,11 @@
       ],
       "category": "other",
       "source_list": "2122594457271070969",
-      "delete_after_hours": 40
+      "delete_after_hours": 40,
+      "linkmisty_url": "https://linkmisty.com/c/3nya89h/",
+      "linkmisty_card_id": "12297",
+      "tree_reply": "タクシー通勤、怒られる理由がこれでした\n読むとモヤモヤする\nhttps://linkmisty.com/c/3nya89h/",
+      "tree_reply_required": true
     },
     {
       "id": 92,
@@ -897,7 +901,11 @@
       ],
       "category": "other",
       "source_list": "2122594457271070969",
-      "delete_after_hours": 40
+      "delete_after_hours": 40,
+      "linkmisty_url": "https://linkmisty.com/c/kdz5s0835458/",
+      "linkmisty_card_id": "12299",
+      "tree_reply": "最後の一言で全部もっていかれる\n全文はこちら\nhttps://linkmisty.com/c/kdz5s0835458/",
+      "tree_reply_required": true
     },
     {
       "id": 94,
@@ -958,7 +966,11 @@
       "media": [
         "media/p98_1.jpg"
       ],
-      "category": "quiz"
+      "category": "quiz",
+      "linkmisty_url": "https://linkmisty.com/c/r2h46925177/",
+      "linkmisty_card_id": "12303",
+      "tree_reply": "答え、これでした\n言われてみれば確かに、、\nhttps://linkmisty.com/c/r2h46925177/",
+      "tree_reply_required": true
     },
     {
       "id": 99,
@@ -986,7 +998,11 @@
       "media_type": "video",
       "media": [
         "media/p102_1.mp4"
-      ]
+      ],
+      "linkmisty_url": "https://linkmisty.com/c/p9a676z/",
+      "linkmisty_card_id": "12305",
+      "tree_reply": "無視してる理由がこっち側でした\n闇深すぎる、、\nhttps://linkmisty.com/c/p9a676z/",
+      "tree_reply_required": true
     },
     {
       "id": 103,
