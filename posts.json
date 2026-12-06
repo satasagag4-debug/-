@@ -1,5 +1,5 @@
 {
-  "total": 273,
+  "total": 274,
   "posts": [
     {
       "id": 1,
@@ -3516,9 +3516,28 @@
       ],
       "is_celebrity": true,
       "delete_after_40h": true
+    },
+    {
+      "id": 287,
+      "status": "queued",
+      "category": "news",
+      "is_news": true,
+      "is_trend_news": true,
+      "is_celebrity": true,
+      "delete_after_40h": true,
+      "tree_reply_required": false,
+      "title": "日産「新型スカイライン」をサプライズ初披露！エスピノーサCEO自らドライブ",
+      "text": "日産が「新型スカイライン」を富士スピードウェイでサプライズ初披露😳🔥\n\nR34風のフォルムに丸目4灯テール、さらにエスピノーサCEO自らステアリングを握って登場…！\n\n詳細はこちら👇\nhttps://linkmisty.com/c/sfytuz2k/",
+      "media_type": "text",
+      "media": [],
+      "media_files": [],
+      "linkmisty_url": "https://linkmisty.com/c/sfytuz2k/",
+      "linkmisty_card_id": "12533",
+      "added_at": "2026-12-06T19:08:30+09:00",
+      "post_count": 0
     }
   ],
-  "updated_at": "2026-12-06T14:51:16+09:00",
-  "total_posts": 273,
-  "max_id": 286
+  "updated_at": "2026-12-06T19:09:40+09:00",
+  "total_posts": 274,
+  "max_id": 287
 }
