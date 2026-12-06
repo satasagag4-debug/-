@@ -1,5 +1,5 @@
 {
-  "total": 272,
+  "total": 273,
   "posts": [
     {
       "id": 1,
@@ -3487,9 +3487,38 @@
       "added_at": "2026-12-05T19:09:55+09:00",
       "post_count": 0,
       "note": "2026-12-05 19:00 トレンドニュース枠。松本人志(63)が12/5 19:00の『DOWNTOWN+』生配信で復帰。同日公式Xが「松本人志様」張り紙ショットを公開（オリコン 12-05）。Linkmistyニュースカード 540pet828425。"
+    },
+    {
+      "id": 286,
+      "text": "芸能人の卒アルを調べてみたら、\n学生時代から完成されすぎてた🤣www",
+      "media_type": "image",
+      "media": [
+        "media/preset286_img1.jpg",
+        "media/preset286_img2.jpg",
+        "media/preset286_img3.jpg",
+        "media/preset286_img4.jpg",
+        "media/preset286_img5.jpg",
+        "media/preset286_img6.jpg",
+        "media/preset286_img7.jpg",
+        "media/preset286_img8.jpg",
+        "media/preset286_img9.jpg",
+        "media/preset286_img10.jpg",
+        "media/preset286_img11.jpg",
+        "media/preset286_img12.jpg",
+        "media/preset286_img13.jpg",
+        "media/preset286_img14.jpg",
+        "media/preset286_img15.jpg",
+        "media/preset286_img16.jpg",
+        "media/preset286_img17.jpg",
+        "media/preset286_img18.jpg",
+        "media/preset286_img19.jpg",
+        "media/preset286_img20.jpg"
+      ],
+      "is_celebrity": true,
+      "delete_after_40h": true
     }
   ],
-  "updated_at": "2026-12-05T19:09:55+09:00",
-  "total_posts": 272,
-  "max_id": 285
+  "updated_at": "2026-12-06T14:51:16+09:00",
+  "total_posts": 273,
+  "max_id": 286
 }

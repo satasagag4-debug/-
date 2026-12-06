@@ -2183,3 +2183,14 @@
   あなたはどの席に座る？
   
   選んだ番号と理由、聞かせてください
+
+## ID 286
+- title: 芸能人の卒アルプロフィールカード20枚（学生時代から完成されすぎ）
+- status: queued
+- category: celebrity_trend
+- media (image): media/preset286_img1.jpg, media/preset286_img2.jpg, media/preset286_img3.jpg, media/preset286_img4.jpg, media/preset286_img5.jpg, media/preset286_img6.jpg, media/preset286_img7.jpg, media/preset286_img8.jpg, media/preset286_img9.jpg, media/preset286_img10.jpg, media/preset286_img11.jpg, media/preset286_img12.jpg, media/preset286_img13.jpg, media/preset286_img14.jpg, media/preset286_img15.jpg, media/preset286_img16.jpg, media/preset286_img17.jpg, media/preset286_img18.jpg, media/preset286_img19.jpg, media/preset286_img20.jpg
+- is_celebrity: true
+- delete_after_40h: true
+- text:
+  芸能人の卒アルを調べてみたら、
+  学生時代から完成されすぎてた🤣www
