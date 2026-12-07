@@ -1,5 +1,5 @@
 {
-  "total": 276,
+  "total": 277,
   "posts": [
     {
       "id": 1,
@@ -3572,9 +3572,29 @@
       "linkmisty_card_id": "12670",
       "added_at": "2026-12-07T19:10:30+09:00",
       "post_count": 0
+    },
+    {
+      "id": 290,
+      "status": "queued",
+      "category": "shock_visual",
+      "text": "なんでこの人レンゲで水飲んでるんだろう、、\n\n頭おかしくなったのかな？と思いながら見てたんだけどコメ欄で理由知ってゾッとした\n\n闇深すぎるだろ...",
+      "media_type": "video",
+      "media": [
+        "media/preset290_video.mp4"
+      ],
+      "media_files": [
+        "media/preset290_video.mp4"
+      ],
+      "linkmisty_url": "https://linkmisty.com/c/sni784308/",
+      "linkmisty_card_id": "12680",
+      "tree_reply_required": true,
+      "source_url": "https://x.com/snsmonchiii/status/2129730242541719567",
+      "source_author": "@snsmonchiii",
+      "added_at": "2026-12-07T20:22:02+09:00",
+      "post_count": 0
     }
   ],
-  "updated_at": "2026-12-07T19:11:20+09:00",
-  "total_posts": 276,
-  "max_id": 289
+  "updated_at": "2026-12-07T20:24:52+09:00",
+  "total_posts": 277,
+  "max_id": 290
 }
