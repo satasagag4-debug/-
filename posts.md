@@ -2217,3 +2217,17 @@
   映画『VIVANT』、公開3日間で興収58億円＆358万人動員で日本映画史上歴代1位ってエグすぎるだろ…初日19億も過去最高ってやばい
   
   https://linkmisty.com/c/xre1c8260085/
+
+## ID 290
+- media (video): media/preset290_video.mp4
+- status: queued
+- category: shock_visual
+- tree_reply_required: true
+- linkmisty_url: https://linkmisty.com/c/sni784308/
+- source: https://x.com/snsmonchiii/status/2129730242541719567
+- text:
+  なんでこの人レンゲで水飲んでるんだろう、、
+
+  頭おかしくなったのかな？と思いながら見てたんだけどコメ欄で理由知ってゾッとした
+
+  闇深すぎるだろ...
