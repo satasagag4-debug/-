@@ -1,46 +1,46 @@
 {
- "version": 1,
- "updated_at": "2026-12-07T19:11:20+09:00",
- "total_posts": 276,
- "max_id": 289,
- "rules_version": "2026-12-01-r64",
- "files": {
-  "posts": "posts.json",
-  "rules": "rules.md",
-  "rules_json": "rules.json",
-  "precheck_script": "scripts/precheck_slot.py"
- },
- "removed_ids": [
-  5,
-  27,
-  100,
-  205,
-  207,
-  273,
-  274,
-  275,
-  276
- ],
- "media_repaired_ids": [
-  28,
-  52,
-  53,
-  54,
-  55,
-  56,
-  57,
-  58,
-  59,
-  60,
-  61
- ],
- "latest_updated_ids": [
-  91,
-  93,
-  98,
-  102
- ],
- "latest_added_ids": [
-  289
- ]
+  "version": 1,
+  "updated_at": "2026-12-07T19:11:20+09:00",
+  "total_posts": 276,
+  "max_id": 289,
+  "rules_version": "2026-12-01-r64",
+  "files": {
+    "posts": "posts.json",
+    "rules": "rules.md",
+    "rules_json": "rules.json",
+    "precheck_script": "scripts/precheck_slot.py"
+  },
+  "removed_ids": [
+    5,
+    27,
+    100,
+    205,
+    207,
+    273,
+    274,
+    275,
+    276
+  ],
+  "media_repaired_ids": [
+    28,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61
+  ],
+  "latest_updated_ids": [
+    91,
+    93,
+    98,
+    102
+  ],
+  "latest_added_ids": [
+    289
+  ]
 }
