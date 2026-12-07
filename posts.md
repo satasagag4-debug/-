@@ -2204,3 +2204,16 @@
 - delete_after_40h: true
 - text:
   M-1決勝進出者9組をまとめてみたけど、どのコンビが優勝してもおかしくないなwww☺️
+
+## ID 289
+- title: 映画『VIVANT』公開3日間で興収58億円突破！初日・3日間で日本映画史上歴代1位を記録
+- status: queued
+- category: news
+- is_news: true
+- is_trend_news: true
+- is_celebrity: true
+- delete_after_40h: true
+- text:
+  映画『VIVANT』、公開3日間で興収58億円＆358万人動員で日本映画史上歴代1位ってエグすぎるだろ…初日19億も過去最高ってやばい
+  
+  https://linkmisty.com/c/xre1c8260085/
