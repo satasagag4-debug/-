@@ -2235,3 +2235,14 @@
   そういうことか…
   理由知ったらマジで怖すぎだろ👇
   https://linkmisty.com/c/sni784308/
+## ID 291
+- media (video): media/preset291_video.mp4
+- status: queued
+- category: shock_visual
+- tree_reply_required: true
+- linkmisty_url: https://linkmisty.com/c/ukey673005/
+- source: https://x.com/zanei10pe/status/2129741422194720837
+- text:
+  正直、言葉失った……。
+
+  何も言わずに、とにかく1回最後まで見てほしい😳
