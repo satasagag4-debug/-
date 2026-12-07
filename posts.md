@@ -2194,3 +2194,13 @@
 - text:
   芸能人の卒アルを調べてみたら、
   学生時代から完成されすぎてた🤣www
+
+## ID 288
+- title: M-1決勝進出者9組プロフィールカード（2025）
+- status: queued
+- category: celebrity_trend
+- media (image): media/preset288_img1.jpg, media/preset288_img2.jpg, media/preset288_img3.jpg, media/preset288_img4.jpg, media/preset288_img5.jpg, media/preset288_img6.jpg, media/preset288_img7.jpg, media/preset288_img8.jpg, media/preset288_img9.jpg
+- is_celebrity: true
+- delete_after_40h: true
+- text:
+  M-1決勝進出者9組をまとめてみたけど、どのコンビが優勝してもおかしくないなwww☺️

@@ -1,5 +1,5 @@
 {
-  "total": 274,
+  "total": 275,
   "posts": [
     {
       "id": 1,
@@ -3535,9 +3535,27 @@
       "linkmisty_card_id": "12533",
       "added_at": "2026-12-06T19:08:30+09:00",
       "post_count": 0
+    },
+    {
+      "id": 288,
+      "text": "M-1決勝進出者9組をまとめてみたけど、どのコンビが優勝してもおかしくないなwww☺️",
+      "media_type": "image",
+      "media": [
+        "media/preset288_img1.jpg",
+        "media/preset288_img2.jpg",
+        "media/preset288_img3.jpg",
+        "media/preset288_img4.jpg",
+        "media/preset288_img5.jpg",
+        "media/preset288_img6.jpg",
+        "media/preset288_img7.jpg",
+        "media/preset288_img8.jpg",
+        "media/preset288_img9.jpg"
+      ],
+      "is_celebrity": true,
+      "delete_after_40h": true
     }
   ],
-  "updated_at": "2026-12-06T19:09:40+09:00",
-  "total_posts": 274,
-  "max_id": 287
+  "updated_at": "2026-12-07T14:51:12+09:00",
+  "total_posts": 275,
+  "max_id": 288
 }
