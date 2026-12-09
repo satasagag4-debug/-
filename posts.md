@@ -2251,7 +2251,7 @@
 - status: queued
 - category: shock_visual
 - is_train: true
-- tree_reply_required: true
+- tree_reply_required: false
 - linkmisty_url: https://linkmisty.com/c/l9pgaf195100/
 - source: https://x.com/sinabaeee/status/2130526015940424154
 - text:
