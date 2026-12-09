@@ -2246,3 +2246,17 @@
   正直、言葉失った……。
 
   何も言わずに、とにかく1回最後まで見てほしい😳
+## ID 292
+- media (video): media/preset292_video.mp4
+- status: queued
+- category: shock_visual
+- is_train: true
+- tree_reply_required: true
+- linkmisty_url: https://linkmisty.com/c/l9pgaf195100/
+- source: https://x.com/sinabaeee/status/2130526015940424154
+- text:
+  これ嘘でしょ？？？？？？？
+
+  駅のホームがとんでもないことになってて「何が起きたんだろう」とずっと見ながら考えてたんだけど理由知って震えが止まらなくなった、、、
+
+  助けて、帰れないんだけど…
