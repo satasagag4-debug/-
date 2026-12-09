@@ -1,0 +1,43 @@
+{
+ "version": 1,
+ "updated_at": "2026-12-09T22:32:00+09:00",
+ "total_posts": 279,
+ "max_id": 292,
+ "rules_version": "2026-12-01-r64",
+ "files": {
+  "posts": "posts.json",
+  "rules": "rules.md",
+  "rules_json": "rules.json",
+  "precheck_script": "scripts/precheck_slot.py"
+ },
+ "removed_ids": [
+  5,
+  27,
+  100,
+  205,
+  207,
+  273,
+  274,
+  275,
+  276
+ ],
+ "media_repaired_ids": [
+  28,
+  52,
+  53,
+  54,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61
+ ],
+ "latest_updated_ids": [
+  292
+ ],
+ "latest_added_ids": [
+  292
+ ]
+}
